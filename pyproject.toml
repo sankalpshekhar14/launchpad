@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "launchpad-ai"
-version = "0.1.1"
+version = "0.1.2"
 description = "Turn AI/ML research into production-ready capabilities with typed Pydantic contracts, exposed through pluggable delivery adapters (HTTP, CLI, gRPC, queues)."
 readme = "README.md"
 license = { text = "Apache-2.0" }
@@ -31,6 +31,7 @@ dependencies = [
     "pydantic>=2.0",
     "typer>=0.12",
     "rich>=13.0",
+    "pyyaml>=6.0",
 ]
 
 [project.urls]
@@ -43,8 +44,12 @@ http = [
     "fastapi>=0.111",
     "uvicorn[standard]>=0.30",
 ]
+mcp = [
+    "mcp>=1.0",
+]
 all = [
     "launchpad-ai[http]",
+    "launchpad-ai[mcp]",
 ]
 
 [project.scripts]
