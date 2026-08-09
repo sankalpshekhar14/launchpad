@@ -1,0 +1,8 @@
+metadata:
+  version: "1.0"
+
+spec:
+  interfaces:
+    mcp:
+      enabled: true
+      transport: stdio

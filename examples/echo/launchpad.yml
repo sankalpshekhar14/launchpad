@@ -1,0 +1,17 @@
+metadata:
+  version: "1.0"
+
+spec:
+  interfaces:
+    http:
+      enabled: true
+      host: 0.0.0.0
+      port: 8080
+      route_prefix: ""   # set to e.g. /v1 to prefix all routes
+
+      # Uncomment to enable CORS
+      # cors:
+      #   origins: ["*"]
+      #   allow_credentials: false
+      #   allow_methods: ["*"]
+      #   allow_headers: ["*"]
